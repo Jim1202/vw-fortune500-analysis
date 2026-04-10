@@ -1,0 +1,7 @@
+year,rank,name,sector,industry,revenues,revchange,profits,prftchange,assets,employees,hqcity,hqstate,newcomer,profitable,ceowoman,jobgrowth,permalink,revenue_b,profit_b,profit_margin_pct
+2019,9,Volkswagen,Motor Vehicles & Parts,Motor Vehicles and Parts,278341.5,7.0,14322.5,9.3,523672.3,664496,Wolfsburg,,no,yes,no,yes,https://fortune.com/global500/2019/volkswagen/,278.3415,14.3225,5.145657402866623
+2019,10,Toyota Motor,Motor Vehicles & Parts,Motor Vehicles and Parts,272612.0,2.8,16982.0,-24.6,469295.6,370870,Toyota,,no,yes,no,yes,https://fortune.com/global500/2019/toyota-motor/,272.612,16.982,6.229366278813845
+2020,7,Volkswagen,Motor Vehicles & Parts,Motor Vehicles & Parts,282760.0,1.6,15542.0,8.5,547810.9,671205,Wolfsburg,,no,yes,no,yes,https://fortune.com/company/volkswagen/global500/,282.76,15.542,5.496534163247984
+2020,10,Toyota Motor,Motor Vehicles & Parts,Motor Vehicles & Parts,275288.0,1.0,19096.2,12.4,487465.9,359542,Toyota,,no,yes,no,no,https://fortune.com/company/toyota-motor/global500/,275.288,19.0962,6.936807997442679
+2021,10,Volkswagen,Motor Vehicles & Parts,Motor Vehicles & Parts,253965.0,-10.2,10103.5,-35.0,608368.1,662575,Wolfsburg,,no,yes,no,no,https://fortune.com/company/volkswagen/global500/,253.965,10.1035,3.978304097021243
+2021,9,Toyota Motor,Motor Vehicles & Parts,Motor Vehicles & Parts,256721.7,-6.5,21180.1,13.1,562994.0,366283,Toyota,,no,yes,no,yes,https://fortune.com/company/toyota-motor/global500/,256.7217,21.1801,8.25021803766491
